@@ -5,7 +5,7 @@ from typing import Literal, Optional
 from uuid import uuid4
 from html import escape
 
-app = FastAPI(title="ANIMORA AI API", description="Starter API for anime movie project planning. Video generation is not yet integrated.", version="0.2.0")
+app = FastAPI(title="ASTROBIOTIX ANIMATION STUDIOS API", description="Starter API for anime movie project planning. Video generation is not yet integrated.", version="0.2.0")
 
 class MovieRequest(BaseModel):
     title: str = Field(..., min_length=1)
@@ -24,13 +24,13 @@ movies = {}
 
 def html_page(title, body):
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1"><title>{escape(title)} | ANIMORA AI</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>{escape(title)} | ASTROBIOTIX ANIMATION STUDIOS</title>
 <style>body{{font:16px/1.65 Arial,sans-serif;max-width:850px;margin:40px auto;padding:0 20px;color:#222}}h1,h2{{color:#5126a8}}.note{{background:#fff4d6;padding:14px;border-radius:8px}}</style>
-</head><body><p><a href="/">ANIMORA AI</a></p><h1>{escape(title)}</h1>{body}</body></html>"""
+</head><body><p><a href="/">ASTROBIOTIX ANIMATION STUDIOS</a></p><h1>{escape(title)}</h1>{body}</body></html>"""
 
 @app.get("/", response_class=HTMLResponse)
 def home():
-    return html_page("ANIMORA AI API", """<p>Starter service for anime movie project planning. It does not currently generate images, audio, or video.</p>
+    return html_page("ASTROBIOTIX ANIMATION STUDIOS API", """<p>Starter service for anime movie project planning. It does not currently generate images, audio, or video.</p>
 <ul><li><a href="/docs">API documentation</a></li><li><a href="/openapi.json">OpenAPI specification</a></li><li><a href="/privacy">Privacy Policy</a></li><li><a href="/terms">Terms of Service</a></li></ul>""")
 
 @app.get("/privacy", response_class=HTMLResponse)
@@ -38,7 +38,7 @@ def privacy():
     return html_page("Privacy Policy", """
 <div class="note"><b>Before publishing:</b> Replace [CONTACT EMAIL] with an email you monitor. Review this policy against your actual hosting, logging, and future AI providers.</div>
 <p><b>Last updated:</b> 7 December 2026</p>
-<h2>1. Operator and contact</h2><p>ANIMORA AI is an independent project. Privacy questions: [CONTACT EMAIL].</p>
+<h2>1. Operator and contact</h2><p>ASTROBIOTIX ANIMATION STUDIOS is an independent project. Privacy questions: [CONTACT EMAIL].</p>
 <h2>2. Information submitted</h2><p>The current API accepts movie titles, story text, animation style, mode, target language, scene descriptions and optional dialogue. Do not submit passwords, payment-card details or sensitive personal information.</p>
 <h2>3. Current data handling</h2><p>In this starter version, project records are held in application memory while the server process runs. They may be lost when the service restarts. There are currently no user accounts, authentication features or persistent project storage.</p>
 <h2>4. Hosting and logs</h2><p>The API is hosted by a third-party provider. That provider may process technical information such as request metadata and server logs under its own terms and privacy documentation. Review the provider's current policies for details.</p>
@@ -52,7 +52,7 @@ def terms():
     return html_page("Terms of Service", """
 <div class="note"><b>Before publishing:</b> Replace [CONTACT EMAIL]. This is a starter template, not legal advice; have it reviewed for your location and intended markets.</div>
 <p><b>Last updated:</b> 7 December 2026</p>
-<h2>1. Agreement</h2><p>By using ANIMORA AI, you agree to these Terms. If you do not agree, do not use the service.</p>
+<h2>1. Agreement</h2><p>By using ASTROBIOTIX ANIMATION STUDIOS, you agree to these Terms. If you do not agree, do not use the service.</p>
 <h2>2. Current service</h2><p>The current starter API creates anime movie project plans and scene descriptions. It does not currently generate images, animation, voices, music or finished video. Features may change.</p>
 <h2>3. Your content</h2><p>You retain rights you already hold in content you submit. You are responsible for having the rights and permissions needed to submit and use that content.</p>
 <h2>4. Acceptable use</h2><p>Do not use the service to break laws, violate others' rights, distribute malicious code, attempt unauthorized access, disrupt the service or submit content you are not authorized to use.</p>
