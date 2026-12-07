@@ -36,21 +36,21 @@ def home():
 @app.get("/privacy", response_class=HTMLResponse)
 def privacy():
     return html_page("Privacy Policy", """
-<div class="note"><b>Before publishing:</b> Replace [CONTACT EMAIL] with an email you monitor. Review this policy against your actual hosting, logging, and future AI providers.</div>
+<div class="note"><b>Contact:</b> For privacy questions, email astrobiotixlabs7@gmail.com. Review this policy whenever hosting, logging, or AI providers change.</div>
 <p><b>Last updated:</b> 7 December 2026</p>
-<h2>1. Operator and contact</h2><p>ASTROBIOTIX ANIMATION STUDIOS is an independent project. Privacy questions: [CONTACT EMAIL].</p>
+<h2>1. Operator and contact</h2><p>ASTROBIOTIX ANIMATION STUDIOS is an independent project. Privacy questions: astrobiotixlabs7@gmail.com.</p>
 <h2>2. Information submitted</h2><p>The current API accepts movie titles, story text, animation style, mode, target language, scene descriptions and optional dialogue. Do not submit passwords, payment-card details or sensitive personal information.</p>
 <h2>3. Current data handling</h2><p>In this starter version, project records are held in application memory while the server process runs. They may be lost when the service restarts. There are currently no user accounts, authentication features or persistent project storage.</p>
 <h2>4. Hosting and logs</h2><p>The API is hosted by a third-party provider. That provider may process technical information such as request metadata and server logs under its own terms and privacy documentation. Review the provider's current policies for details.</p>
 <h2>5. AI providers</h2><p>This starter version does not send story or scene content to an external AI generation provider. If AI image, video, voice or other integrations are added, this policy must be updated to identify the providers and explain what information is shared before launch.</p>
 <h2>6. Security and retention</h2><p>Reasonable safeguards should be maintained, but no internet service can guarantee absolute security. In-memory project data is not designed for long-term retention and may disappear when the server restarts.</p>
 <h2>7. Children</h2><p>The service is not designed to knowingly collect personal information from children. The operator should set and enforce an appropriate minimum age before public launch.</p>
-<h2>8. Changes and contact</h2><p>This policy may change as features and data practices change. Contact: [CONTACT EMAIL].</p>""")
+<h2>8. Changes and contact</h2><p>This policy may change as features and data practices change. Contact: astrobiotixlabs7@gmail.com.</p>""")
 
 @app.get("/terms", response_class=HTMLResponse)
 def terms():
     return html_page("Terms of Service", """
-<div class="note"><b>Before publishing:</b> Replace [CONTACT EMAIL]. This is a starter template, not legal advice; have it reviewed for your location and intended markets.</div>
+<div class="note"><b>Contact:</b> For questions about these Terms, email astrobiotixlabs7@gmail.com. These Terms are a starter template, not legal advice; have them reviewed for your location and intended markets.</div>
 <p><b>Last updated:</b> 7 December 2026</p>
 <h2>1. Agreement</h2><p>By using ASTROBIOTIX ANIMATION STUDIOS, you agree to these Terms. If you do not agree, do not use the service.</p>
 <h2>2. Current service</h2><p>The current starter API creates anime movie project plans and scene descriptions. It does not currently generate images, animation, voices, music or finished video. Features may change.</p>
@@ -59,7 +59,7 @@ def terms():
 <h2>5. Availability and storage</h2><p>This is an early-stage service. Project data may be lost when the server restarts. The service may be unavailable, changed or discontinued. Keep your own copies of important work.</p>
 <h2>6. Third-party services</h2><p>The service is hosted by a third-party provider. If AI generation or other integrations are added, their terms may also apply and these Terms should be updated before launch.</p>
 <h2>7. Disclaimer and liability</h2><p>To the extent permitted by applicable law, the service is provided “as is” and “as available” without a guarantee of uninterrupted or error-free operation. Nothing in these Terms excludes liability that cannot legally be excluded.</p>
-<h2>8. Changes and contact</h2><p>These Terms may be updated as the service develops. Contact: [CONTACT EMAIL].</p>""")
+<h2>8. Changes and contact</h2><p>These Terms may be updated as the service develops. Contact: astrobiotixlabs7@gmail.com.</p>""")
 
 @app.get("/health")
 def health():
