@@ -1,4 +1,4 @@
-# ANIMORA AI API — starter
+# ASTROBIOTIX ANIMATION STUDIOS — AI Anime Movie Generator
 
 This is a **starter backend**, not a finished anime video generator.
 
